@@ -1,0 +1,9 @@
+# Repo archetype declaration. Read by automation/repo-audit/.
+# Declared, not detected: the repo says what it is, the audit never guesses.
+archetype: python-service
+ecosystem: python
+
+# Deviations are DECLARED, never silently tolerated. An empty list here means
+# every rule for python-service applies. `lockfile.missing` is a REAL open gap
+# tracked as Phase 5, deliberately not waived: hiding it would defeat the point.
+exceptions: []
