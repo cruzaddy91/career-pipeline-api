@@ -130,26 +130,14 @@ real.
 
 ---
 
-## Markdown lint checklist (workspace)
-
-These align with the workspace [`.markdownlint.json`](../../.markdownlint.json) when reachable
-from this path:
-
-- **Fenced code blocks:** declare a language (`bash`, `text`, `mermaid`, …).
-- **Headings and lists:** keep one blank line after a heading before lists or body text.
-- **Tables:** align pipes with the header row.
-
----
-
 ## References
 
 | Resource | Notes |
 | :-- | :-- |
 | [docs/PROJECT_BRIEF.md](docs/PROJECT_BRIEF.md) | Charter, decision log, AWS analog map, roadmap |
+| [SECURITY.md](SECURITY.md) | Security posture, secrets handling, deployment prerequisites |
 | [USAJOBS API](https://developer.usajobs.gov/) | Official job data source |
 | [FastAPI](https://fastapi.tiangolo.com/) | Web framework |
-| [DOCUMENT_TEMPLATE.md](../../automation/templates/github-markdown/DOCUMENT_TEMPLATE.md) | Canonical Markdown shell |
-| [Workspace standards](../../automation/workspace-standards/README.md) | Bronze / Silver / Gold rubric |
 
 ---
 
