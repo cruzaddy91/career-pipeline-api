@@ -121,6 +121,11 @@ in [`docs/PROJECT_BRIEF.md`](docs/PROJECT_BRIEF.md) so the codebase itself teach
 version: Postgres in Docker -> RDS, `.env` -> Secrets Manager / SSM, local logs -> CloudWatch,
 the Uvicorn process -> ECS Fargate or App Runner.
 
+One thing that mapping deliberately does not cover: this API is **intentionally
+unauthenticated** and is not deployed. See [`SECURITY.md`](SECURITY.md) for why that is
+acceptable locally and what would be prerequisites before any of the AWS analogs above became
+real.
+
 </details>
 
 ---

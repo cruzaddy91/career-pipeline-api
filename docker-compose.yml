@@ -10,7 +10,9 @@ services:
       POSTGRES_PASSWORD: postgres
       POSTGRES_DB: career_pipeline
     ports:
-      - "5432:5432"
+      # Loopback only. The short form ("5432:5432") binds 0.0.0.0, which would
+      # publish a default-credential Postgres to every host on the network.
+      - "127.0.0.1:5432:5432"
     healthcheck:
       # Compose waits for this before reporting the service healthy.
       test: ["CMD-SHELL", "pg_isready -U postgres"]
